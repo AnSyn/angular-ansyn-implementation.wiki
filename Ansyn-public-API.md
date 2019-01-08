@@ -87,6 +87,14 @@ register to active center changes
 api.onShadowMouseProduce$.subscribe((coordinates) => console.log(coordinates))
 ```
 
+### setMapPositionByRect(rect: Polygon) 
+
+`rect`: a rectangle polygon. It should be closed (the last coordinate same as the first).
+
+### setMapPositionByRadius(center: Point, radiusInMeters: number, search: boolean = false)
+
+When the `search` parameter is `true`, the component performs a search for overlays, at the `center` point.
+
 ## Overlays display
 
 ### displayOverLay(overlay: IOverlay)
@@ -133,6 +141,37 @@ Sets Anotations To all imagery maps
 ### deleteAllAnnotations()
 
 Remove all anotations from imagery
+
+## Search for overlays
+
+### setOverlaysCriteria(criteria: IOverlaysCriteria)
+
+```typescript
+export interface IOverlaysCriteria {
+	time?: ICaseTimeState;
+	region?: CaseRegionState;
+	dataInputFilters?: ICaseDataInputFiltersState;
+
+export interface ICaseTimeState {
+	type: 'absolute',
+	from: Date,
+	to: Date
+}
+
+export type CaseRegionState = any | Feature<Polygon> | Point | Polygon | Position;
+
+export interface ICaseDataInputFiltersState {
+	fullyChecked: boolean,
+	filters: IDataInputFilterValue[],
+	active: boolean
+}
+
+export interface IDataInputFilterValue {
+	providerName: string,
+	sensorType: string,
+	sensorName: string
+}
+```
 
 ## General
 
