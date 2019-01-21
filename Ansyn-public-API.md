@@ -99,7 +99,7 @@ When the `search` parameter is `true`, the component performs a search for overl
 
 ### displayOverLay(overlay: IOverlay, mapNumber: number = -1)
 
-Displays an overlay on map #mapNumber.
+Displays an overlay on map #mapNumber.  
 If the mapNumber param is omitted, display on the active map.
 
 ### setOverlays(overlays: IOverlay[])
