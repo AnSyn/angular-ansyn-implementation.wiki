@@ -16,6 +16,7 @@ Create a branch to commit & push the updated `package.json` files
 
 # In Ansyn Implementation project
 
-`yarn upgrade [package..]` with the (currently six - 12/19) Ansyn packages. See the project's readme file.
+`yarn upgrade [package..]` with the (currently six - 12/19) Ansyn packages.  
+See the project's readme file.
 
 # Good luck!
