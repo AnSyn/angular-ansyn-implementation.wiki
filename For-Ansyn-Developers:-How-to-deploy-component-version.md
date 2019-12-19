@@ -16,7 +16,10 @@ Create a branch to commit & push the updated `package.json` files
 
 # In Ansyn Implementation project
 
-`yarn upgrade [package..]` with the (currently six - 12/19) Ansyn packages.  
-See the project's readme file for a list of the packages.
+Run `yarn upgrade [package..]` with the Ansyn packages.  
+See the project's readme file for a list of the packages.  
+Currently (12.19) the command is
+
+`yarn upgrade @ansyn/ansyn @ansyn/imagery @ansyn/imagery-cesium @ansyn/ol @ansyn/map-facade @ansyn/menu`
 
 # Good luck!
