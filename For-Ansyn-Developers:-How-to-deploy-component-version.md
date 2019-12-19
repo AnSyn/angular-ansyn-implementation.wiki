@@ -22,4 +22,6 @@ Currently (12.19) the command is
 
 `yarn upgrade @ansyn/ansyn @ansyn/imagery @ansyn/imagery-cesium @ansyn/ol @ansyn/map-facade @ansyn/menu`
 
+Create a branch to commit & push the updated `yarn.lock` file
+
 # Good luck!
