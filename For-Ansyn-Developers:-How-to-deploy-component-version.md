@@ -12,6 +12,8 @@ Publish packages to npm (you need to be login'ed to npm)
 
 `npm run publish:libs`
 
+Create a branch to commit & push the updated `package.json` files
+
 # In Ansyn Implementation project
 
 `yarn upgrade [package..]` with the (currently six) Ansyn packages. See the project's readme file.
