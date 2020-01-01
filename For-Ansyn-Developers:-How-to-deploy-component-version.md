@@ -2,7 +2,7 @@
 
 Bump npm version
 
-`npm version patch`
+`npm version patch --no-git-tag-version`
 
 Build packages (from Linux terminal)
 
